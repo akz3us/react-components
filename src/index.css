@@ -1,0 +1,70 @@
+/* Fonts aligned with raisin.com (Basier Square, Lay Grotesk, Open Sans) */
+@font-face {
+  font-family: 'Basier Square';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src:
+    local('Basier Square Medium'),
+    url('https://eu-assets.contentstack.com/v3/assets/blt4a5ee0113ab335fb/blt5c74c6cc34f17ba9/BasierSquare-Medium.woff2')
+      format('woff2');
+}
+
+@font-face {
+  font-family: 'Lay Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:
+    local('Lay Grotesk'),
+    url('https://eu-assets.contentstack.com/v3/assets/blt4a5ee0113ab335fb/blt890e42a6bdb85c63/LayGrotesk-Regular.woff2')
+      format('woff2');
+}
+
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src:
+    local('Open Sans'),
+    url('https://eu-assets.contentstack.com/v3/assets/blt4a5ee0113ab335fb/blt05ef3c43bc049da5/OpenSans.ttf')
+      format('truetype');
+}
+
+:root {
+  --raisin-bg: #f7f5f3;
+  --raisin-ink: #02193d;
+  --raisin-blue: #3096ff;
+  --raisin-blue-deep: #1d5a9a;
+  --raisin-border: rgba(2, 25, 61, 0.08);
+  --raisin-card: #ffffff;
+  --raisin-muted: rgba(2, 25, 61, 0.72);
+
+  --font-display: 'Lay Grotesk', Verdana, sans-serif;
+  --font-ui: 'Basier Square', Verdana, sans-serif;
+  --font-body: 'Open Sans', Verdana, sans-serif;
+
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: var(--raisin-ink);
+  background: var(--raisin-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100dvh;
+}
